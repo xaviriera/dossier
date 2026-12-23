@@ -1,0 +1,1 @@
+var o=Object.defineProperty;var c=(n,e)=>{for(var t in e)o(n,t,{get:e[t],enumerable:!0})};function s(){try{let n=document.createElement("canvas"),e=n.getContext("webgl2");if(!e)return!1;let t=e.getExtension("WEBGL_lose_context");return t&&t.loseContext(),!0}catch{return!1}}export{c as a,s as b};
