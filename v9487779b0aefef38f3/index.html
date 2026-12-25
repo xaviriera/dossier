@@ -9,7 +9,8 @@
 <title>Tu Espejo · Amor Financiero</title>
 <link rel="preload" href="medios/letra/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="medios/letra/raleway-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilos.css?v=04b4a0d6">
+<link rel="stylesheet" href="estilos.css?v=25ec374b">
+<script>var afIdioma=(function(){var DE_CASA=/^(es|ca|gl|eu)\b/i,UN_ANIO=31536e3;function elegida(){var m=/(?:^|; )af_lengua=(es|en)/.exec(document.cookie);return m?m[1]:""}function elegir(l){var casa=/(^|\.)amorfinanciero\.com$/.test(location.hostname)?"; domain=amorfinanciero.com":"";document.cookie="af_lengua="+l+casa+"; path=/; max-age="+UN_ANIO+"; SameSite=Lax"+(location.protocol==="https:"?"; Secure":"")}function delMovil(){var n=navigator;return DE_CASA.test(n.languages&&n.languages[0]||n.language||"")?"es":"en"}function pedida(){var m=/[?&]lang=(es|en)\b/.exec(location.search);return m?m[1]:""}function limpiar(){var q=location.search.replace(/^\?/,"").split("&").filter(function(p){return p&&!/^(lang|m)=/.test(p)}).join("&");try{history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash)}catch(e){}}function saltar(a){if(!(window.top!==window.self||!/(^|\.)amorfinanciero\.com$/.test(location.hostname))){var p=pedida();if(!(p&&(elegir(p),limpiar(),p==="es"))&&!/bot|crawl|spider|slurp|google|lighthouse|facebookexternalhit|whatsapp|preview/i.test(navigator.userAgent)){var antes=elegida(),q=location.search.replace(/^\?/,""),raiz=document.documentElement;(antes||delMovil())!=="es"&&(antes||(q+=(q?"&":"")+"m=1"),raiz.style.visibility="hidden",setTimeout(function(){raiz.style.visibility=""},4e3),window.addEventListener("pageshow",function(e){e.persisted&&(raiz.style.visibility="")}),location.replace(a+(q?"?"+q:"")))}}}function botones(){document.querySelectorAll("[data-lengua]").forEach(function(b){b.addEventListener("click",function(){elegir(b.getAttribute("data-lengua"))})})}function aviso(){var linea=document.getElementById("afAviso"),sola=/[?&]m=1\b/.test(location.search),vista=!1;limpiar();try{vista=!!localStorage.getItem("af_aviso")}catch(e){}if(!(!linea||!sola||vista||elegida())){linea.hidden=!1;try{localStorage.setItem("af_aviso","1")}catch(e){}linea.querySelector("button").addEventListener("click",function(){linea.hidden=!0})}}return{elegida,elegir,delMovil,pedida,limpiar,saltar,botones,aviso}})();(function(nombres,v){var pide=afIdioma.pedida();pide&&(afIdioma.elegir(pide),afIdioma.limpiar());var antes=pide||afIdioma.elegida(),l=antes||afIdioma.delMovil(),s=document.createElement("script");nombres[l]||(l="es"),document.documentElement.lang=l,window.AF_IDIOMA={lengua:l,nombres,delMovil:!antes,vale:function(){afIdioma.elegir(l)},cambia:function(a){var q=location.search;location.replace(location.pathname+q+(q?"&":"?")+"lang="+a+location.hash)}},s.type="module",s.src="js-"+l+"/app.js?v="+v,document.head.appendChild(s)})({es:"Castellano",en:"English"},"25ec374b");</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rasga" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".045 .06" numOctaves="4" seed="8" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="9" result="p"/><feTurbulence type="fractalNoise" baseFrequency=".5 .9" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .29 0 0 0 0 .21 0 0 0 0 .11 .5 .4 0 0 -.33"/><feComposite in2="p" operator="in"/><feMerge><feMergeNode in="p"/><feMergeNode/></feMerge></filter><filter id="lapiz" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".22" numOctaves="3" seed="5" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="4" result="p"/><feColorMatrix in="r" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 0 0 3.4"/><feComposite in="p" operator="in"/></filter></svg>
@@ -18,7 +19,7 @@
   <div id="escenario"></div>
   <div id="clip" aria-hidden="true"></div>
   <header id="barra">
-    <button type="button" id="atras" aria-label="Volver atrás" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" id="atras" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button type="button" id="piezas"></button>
     <button type="button" id="sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4z"/><path class="ondas" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a8 8 0 0 1 0 10"/><path class="tacha" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg></button>
   </header>
@@ -26,7 +27,6 @@
   <dialog id="hoja"></dialog>
   <div id="inapp" hidden></div>
 </main>
-<noscript><p style="padding:30px;color:#F6F4EF;font:18px sans-serif">Para vivir esta experiencia, activa JavaScript en tu navegador.</p></noscript>
-<script type="module" src="js/app.js?v=04b4a0d6"></script>
+<noscript><p lang="es" style="padding:30px 30px 0;color:#F6F4EF;font:18px sans-serif">Para vivir esta experiencia, activa JavaScript en tu navegador.</p><p lang="en" style="padding:30px 30px 0;color:#F6F4EF;font:18px sans-serif">To live this experience, turn on JavaScript in your browser.</p></noscript>
 </body>
 </html>
