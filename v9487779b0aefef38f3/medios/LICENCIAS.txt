@@ -14,3 +14,5 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 Luna: NASA Scientific Visualization Studio, CGI Moon Kit (dominio público)
 Pueblos y ciudades: GeoNames, CC BY 4.0
 Cuerpo base de la figura: MakeHuman, CC0
+Billetes de euro de la entrada (video/apertura-billetes.mp4, foto/apertura-billetes-ini.jpg): foto real de Pexels, https://www.pexels.com/photo/euro-banknotes-falling-on-desk-19878432/ · Pexels License (uso gratuito, también comercial, sin atribución obligatoria): https://www.pexels.com/license/ · animada y retocada para esta página
+Billetes de dólar de la entrada (video/apertura-billetes-usd.mp4, foto/apertura-billetes-usd-ini.jpg): vídeo real de Mixkit, n.º 18305 · Mixkit Stock Video Free License: https://mixkit.co/license/
