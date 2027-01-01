@@ -1,0 +1,134 @@
+@font-face{font-family:Cor;src:url(m/cormorant-garamond-latin-500-normal.woff2);font-weight:500;font-display:block}
+@font-face{font-family:Cor;src:url(m/cormorant-garamond-latin-500-italic.woff2);font-weight:500;font-style:italic;font-display:block}
+@font-face{font-family:Cor;src:url(m/cormorant-garamond-latin-600-normal.woff2);font-weight:600;font-display:block}
+@font-face{font-family:Ral;src:url(m/raleway-500.woff2);font-weight:500;font-display:block}
+@font-face{font-family:Ral;src:url(m/raleway-600.woff2);font-weight:600;font-display:block}
+:root{--negro:#0E0E0E;--oro:#BEA561;--verde:#2E7D5A;--crema:#F6F4EF;--gris:#6F6F6F}
+#escena{position:fixed;inset:0;z-index:50;background:var(--negro);color:var(--crema);overflow:hidden;font-family:Ral,sans-serif;font-weight:500;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:none}
+#escena[hidden]{display:none}
+#marco{position:absolute;inset:0;max-width:480px;margin:0 auto;overflow:hidden;background:var(--negro)}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease;transform:scale(1.001)}
+.foto.ya{opacity:1}
+.foto.xavi{object-fit:contain;object-position:50% 100%;height:58%;top:42%}
+#velo{position:absolute;inset:0;background:var(--negro);opacity:0;transition:opacity .9s ease}
+#marco.crema #velo{background:var(--crema);opacity:1}
+#marco.crema{color:var(--negro)}
+#rotulo{position:absolute;z-index:6;top:calc(env(safe-area-inset-top) + 12px);left:20px;right:60px;font-size:14px;line-height:1.35;color:var(--crema)}
+#marco.crema #rotulo{color:#4a4a4a}
+#hilo{position:absolute;z-index:6;top:0;left:0;height:2px;width:100%;background:var(--oro);transform-origin:0 0;transform:scaleX(0)}
+#fuera{position:absolute;z-index:7;top:calc(env(safe-area-inset-top) + 4px);right:8px;width:44px;height:44px;border:0;background:none;color:inherit;font:500 26px/44px Ral,sans-serif}
+#letra{position:absolute;z-index:3;left:26px;right:26px;top:16%;display:flex;flex-direction:column;gap:18px}
+#letra.medio{top:0;bottom:0;justify-content:center}
+#letra.arriba{top:11%}
+#letra p{margin:0;font-family:Cor,serif;font-weight:500;font-size:36px;line-height:1.14;letter-spacing:-.005em;text-wrap:balance;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease}
+#letra p.ya{opacity:1;transform:none}
+#letra p.g{font-size:46px;line-height:1.06;font-weight:600}
+#letra p.p{font-family:Ral,sans-serif;font-size:19px;line-height:1.45;letter-spacing:0}
+#letra p.oro{color:var(--oro)}
+#marco.crema #letra p.oro{color:var(--verde)}
+#letra p.c{font-style:italic}
+#gesto{position:absolute;z-index:4;left:20px;right:20px;top:38%}
+.ent{opacity:0;transform:translateY(18px);transition:opacity .45s ease-out,transform .45s cubic-bezier(.2,.8,.2,1)}
+.ent.ya{opacity:1;transform:none}
+.pub{background:var(--crema);color:var(--negro);border-radius:14px;overflow:hidden;touch-action:none}
+.pub header{display:flex;align-items:center;gap:10px;padding:14px 16px;font-size:16px;font-weight:600}
+.pub header i{width:30px;height:30px;border-radius:50%;background:var(--oro);color:var(--negro);display:grid;place-items:center;font:600 18px Cor,serif}
+.pub header small{margin-left:auto;font-weight:500;font-size:14px;color:var(--gris)}
+.pub .cuerpo{background:#22362d;color:var(--crema);padding:38px 22px;font:500 33px/1.14 Cor,serif;min-height:112px;display:flex;align-items:center}
+.pub footer{display:flex;align-items:center;justify-content:space-between;padding:6px 8px 8px}
+.pub button,.chat button{min-width:52px;min-height:52px;border:0;background:none;color:inherit;font:500 16px Ral,sans-serif;padding:0 10px}
+.pub svg{width:32px;height:32px;fill:none;stroke:var(--negro);stroke-width:1.5;transition:fill .18s ease,stroke .18s ease,transform .22s cubic-bezier(.2,1.4,.4,1);display:block;margin:auto}
+.pub.si svg{fill:var(--verde);stroke:var(--verde);transform:scale(1.18)}
+.avi{background:var(--crema);color:var(--negro);border-radius:16px;padding:16px 18px;touch-action:none}
+.avi header{display:flex;justify-content:space-between;font-size:14px;color:#555;margin-bottom:6px}
+.avi b{display:block;font-weight:600;font-size:19px;line-height:1.3}
+.avi.visto{opacity:.55}
+.chat{background:#191b1a;border-radius:16px;padding:16px;font-size:18px;line-height:1.4}
+.chat .de{font-size:14px;color:#b9b6ae;margin:0 0 10px}
+.chat .b{max-width:82%;padding:11px 15px;border-radius:16px;margin:0 0 10px;width:fit-content}
+.chat .ella{background:#2b2e2c}
+.chat .yo{background:#1f4f3b;margin-left:auto}
+.chat .caja{display:flex;align-items:center;background:#2b2e2c;border-radius:26px;padding-left:18px;margin-top:14px;min-height:54px}
+.chat .caja span{flex:1;white-space:pre-wrap}
+.chat .caja span::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--oro);vertical-align:-.16em;margin-left:2px;animation:pal 1.1s steps(1) infinite}
+.chat svg{width:25px;height:25px;fill:none;stroke:var(--crema);stroke-width:1.7;display:block;margin:auto}
+@keyframes pal{50%{opacity:0}}
+#dice{position:absolute;z-index:5;left:26px;right:26px;bottom:calc(env(safe-area-inset-bottom) + 7%);font:500 30px/1.18 Cor,serif;text-wrap:balance;opacity:0;transition:opacity .5s ease}
+#dice.ya{opacity:1}
+#dice.pide{font:500 18px/1.45 Ral,sans-serif}
+#final{position:absolute;z-index:6;left:26px;right:26px;bottom:calc(env(safe-area-inset-bottom) + 6%);display:none;flex-direction:column;gap:10px}
+#final.ya{display:flex}
+#final button{min-height:54px;border-radius:4px;border:1px solid var(--oro);background:var(--negro);color:var(--crema);font:600 17px Ral,sans-serif}
+@media (prefers-reduced-motion:reduce){#escena *{transition-duration:.01s!important;animation:none!important}}
+/* una sola pila: lo que se lee, lo que se toca y lo que contesta van juntos */
+#pila{position:absolute;z-index:3;inset:calc(env(safe-area-inset-top) + 56px) 24px calc(env(safe-area-inset-bottom) + 24px);display:flex;flex-direction:column;justify-content:flex-start;gap:24px;padding-top:9vh;pointer-events:none}
+#pila>*{pointer-events:auto}
+#pila:has(#letra.medio),#pila:has(#gesto>*){justify-content:center;padding-top:0}
+#pila #letra,#pila #gesto,#pila #dice{position:static;inset:auto}
+#pila #letra:empty,#pila #gesto:empty{display:none}
+#pila #dice{display:none}
+#pila:has(#gesto>*) #dice{display:block;min-height:142px}
+#pila:has(#gesto>*) #letra p{font-size:30px}
+.avi{background:#fff;box-shadow:0 10px 30px rgba(14,14,14,.16);padding:18px 20px}
+#marco:not(.crema) .avi{background:var(--crema)}
+.avi header{font-size:15px;color:#444}
+.avi header span:first-child::before{content:"";display:inline-block;width:18px;height:18px;border-radius:5px;background:var(--verde);vertical-align:-3px;margin-right:8px}
+.chat{background:rgba(25,27,26,.94)}
+.foto.xavi{height:80%;top:20%;object-fit:cover;object-position:50% 0}
+#marco::after{content:"";position:absolute;z-index:2;inset:55% 0 0;background:linear-gradient(transparent,rgba(14,14,14,.86));pointer-events:none}
+#marco.crema::after{display:none}
+#final button:first-child{background:var(--oro);color:var(--negro)}
+#marco.crema #final button:last-child{background:none;color:var(--negro);border-color:var(--gris)}
+#pila:has(#letra.bajo){justify-content:flex-end;padding-top:0;padding-bottom:4vh}
+#pila:has(#gesto>*){justify-content:flex-start;padding-top:7vh}
+.avi.visto{opacity:.86}
+.chat:has(.yo) .caja{opacity:.28}
+.foto.fondo{filter:blur(9px) brightness(.62);transform:scale(1.08)}
+#dice.pide{font:500 21px/1.4 Ral,sans-serif}
+.pub button[data-g=pasa]{border:1px solid #8a8a8a;border-radius:26px;min-height:44px;padding:0 20px;margin-right:6px}
+/* arreglos tras mirar las capturas (01:17) */
+#marco::before{content:"";position:absolute;z-index:2;inset:0 0 35%;background:linear-gradient(rgba(14,14,14,.66) 45%,transparent);pointer-events:none}
+#marco.crema::before{display:none}
+#letra p.c{font-weight:500}
+#letra p.oro{color:#D2BB7C}
+.chat:has(.yo) .caja{display:none}
+#marco:has(.foto.xavi.ya)::before{opacity:.35}
+#marco:has(.foto.xavi.ya)::after{inset:46% 0 0;background:linear-gradient(transparent,rgba(14,14,14,.95) 48%)}
+.foto.xavi{height:74%;top:9%;object-position:50% 0;-webkit-mask-image:linear-gradient(#000 62%,transparent 96%);mask-image:linear-gradient(#000 62%,transparent 96%)}
+/* 01:38 · tras mirar las hojas */
+#pila{padding-top:17vh}
+#pila:has(#gesto>*){justify-content:center;padding-top:3vh}
+#dice.pide{font:600 22px/1.35 Ral,sans-serif;color:#fff}
+#marco.crema #dice.pide{color:var(--negro)}
+#dice.ya{transition:opacity .25s ease}
+.pub.ent.ya{transition:transform .6s cubic-bezier(.4,0,.2,1),opacity .2s ease}
+.avi.ent.ya{transition:transform .45s cubic-bezier(.4,0,.2,1),opacity .2s ease}
+.avi b{font-size:24px}
+.avi::after{content:"";display:block;width:42px;height:4px;border-radius:2px;background:#a9a59b;margin:16px auto 0}
+.chat{background:#232725;border:1px solid #454b47;font-size:20px}
+.chat .ella,.chat .caja{background:#343a36}
+.chat .de{font-size:16px}
+#velo{transition:opacity .45s ease}
+/* lo que se toca, con aspecto de botón; letra al centro; Xavi sobre negro */
+#pila{justify-content:center;padding-top:0}
+.avi::after{display:none}
+.avi footer{display:flex;gap:10px;margin-top:16px}
+.avi footer button{flex:1;min-height:50px;border-radius:25px;border:1px solid var(--negro);background:none;color:var(--negro);font:600 17px Ral,sans-serif}
+.avi.visto{opacity:1}
+.avi.visto footer button:first-child{background:var(--negro);color:var(--crema)}
+.avi.visto footer button:last-child{opacity:.3}
+.chat .caja{padding:6px 6px 6px 16px;gap:6px}
+.chat .caja span{font-size:18px;white-space:nowrap}
+.chat .caja button{min-width:46px;min-height:46px;padding:0;border-radius:50%;background:#4c544f}
+.chat .caja button[data-g=toca]{background:var(--verde)}
+#marco:has(.foto.xavi.ya)::before{opacity:0}
+.foto.xavi{filter:brightness(.88) saturate(.9)}
+/* Xavi, como un retrato de estudio: fondo propio, corte recto y el texto debajo */
+.foto.xavi{top:0;height:57%;object-fit:cover;object-position:50% 34%;background:linear-gradient(100deg,#6a6257,#39342d);-webkit-mask-image:none;mask-image:none;filter:sepia(.14) brightness(.93);transition:opacity .9s ease}
+.foto.xavi:not(.ya){transition:opacity .25s ease}
+#marco:has(.foto.xavi.ya)::after{inset:57% 0 0;background:var(--negro)}
+#pila:has(#letra.bajo){justify-content:flex-start;top:59%;padding:2vh 0 0}
+.foto[data-f=xavi-retrato]{height:60%;object-position:50% 0;transition:opacity .9s ease;-webkit-mask-image:linear-gradient(#000 74%,transparent);mask-image:linear-gradient(#000 74%,transparent)}
+.foto[data-f=xavi-retrato]:not(.ya){transition:opacity .25s ease}
+#marco:has([data-f=xavi-retrato].ya)::before,#marco:has([data-f=xavi-retrato].ya)::after{opacity:0}
+#letra p,#dice p{text-wrap:balance}

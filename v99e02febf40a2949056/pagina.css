@@ -1,0 +1,118 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--negro);font:500 18px/1.6 Ral,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:0 22px 96px}
+h1,h2,h3{font-family:Cor,serif;font-weight:600;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+
+/* Arriba: la tecla y los tres arranques, en oscuro */
+.alto{background:var(--negro);color:var(--crema);padding:calc(env(safe-area-inset-top) + 34px) 22px 44px}
+.alto>div{max-width:680px;margin:0 auto}
+.alto .aviso{font-size:16px;line-height:1.5;color:#c9c6bf}
+.alto h1{font-size:40px;line-height:1.1;margin:30px 0 14px}
+.alto .para{max-width:36em;color:#dedbd4}
+.tres{display:grid;gap:16px;margin-top:34px}
+.vive{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:226px;width:100%;padding:20px;border:0;border-radius:4px;overflow:hidden;text-align:left;color:var(--crema);background:#1a1a1a;transition:transform .16s ease-out}
+.vive:active{transform:scale(.985)}
+.vive img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.vive::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 18%,rgba(14,14,14,.86) 78%)}
+.vive>span{position:relative;z-index:1}
+.vive .n{font:600 32px/1.1 Cor,serif}
+.vive .l{margin-top:8px;font-size:17px;line-height:1.45}
+.vive .v{margin-top:14px;font-weight:600;font-size:17px;color:#d8c48a}
+
+/* La línea */
+.linea{padding:52px 0 20px}
+.linea h2,.bloque>h2{font-size:34px;line-height:1.12}
+.linea>p{margin-top:10px}
+.linea svg{display:block;width:100%;height:auto;margin:22px 0 8px;overflow:visible}
+.linea .eje{stroke:#cfcabf;stroke-width:1}
+.linea .tr{fill:none;stroke:var(--verde);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.linea circle{fill:var(--negro)}
+.linea circle.boca{fill:var(--crema);stroke:var(--negro);stroke-width:2.5}
+.linea ol{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid #d9d4c8}
+.linea li a{display:grid;grid-template-columns:54px 1fr;gap:4px 10px;padding:13px 0;border-bottom:1px solid #d9d4c8;text-decoration:none}
+.linea li b{font:600 22px/1.25 Cor,serif}
+.linea li span{font-variant-numeric:tabular-nums;color:#57534b;line-height:1.5}
+.linea li em{grid-column:2;font-style:normal;font-size:16px;line-height:1.45;color:#57534b}
+
+/* El guion, como una película */
+.esc{padding:60px 0 0;scroll-margin-top:0}
+.esc .hora{font-variant-numeric:tabular-nums;color:#57534b}
+.esc h2{font-size:38px;line-height:1.08;margin:2px 0 22px}
+.esc .ve{border-left:2px solid var(--oro);padding-left:16px;color:#3d3a34}
+.dice{margin:24px 0}
+.dice .q{margin-top:20px;font-size:16px;color:#57534b}
+.dice .t{font:500 27px/1.26 Cor,serif;margin-top:5px;text-wrap:pretty}
+.dice .b{margin-top:16px;font-weight:600}
+.dice .c{margin-top:12px;font-size:16px;color:#57534b}
+.hace{margin:0 0 14px}
+.boca{margin:22px 0;padding:18px;background:var(--negro);color:var(--crema);border-radius:4px}
+.siente{margin-top:12px}
+details{margin-top:18px;border-top:1px solid #d9d4c8}
+details+details{margin-top:0}
+summary{min-height:48px;padding:12px 0;font-weight:600;cursor:pointer;list-style-position:outside}
+details>div{padding:0 0 18px}
+details p+p,.bloque p+p{margin-top:10px}
+.bloque{padding-top:68px}
+.bloque>h2{margin-bottom:14px}
+.bloque h3{font-size:25px;line-height:1.2;margin:28px 0 8px}
+.bloque ul{list-style:none;margin:16px 0 0;padding:0}
+.bloque li{padding:16px 0;border-top:1px solid #d9d4c8}
+.decia{color:#57534b}
+@media (min-width:640px){.tres{grid-template-columns:repeat(3,1fr)}.vive{min-height:330px}.alto h1{font-size:54px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vive{transition:none}}
+
+/* Segunda vuelta: la línea se explica sola y el guion parece un guion */
+.vive{min-height:250px}
+.vive img{opacity:1;filter:brightness(1.25)}
+.vive .v{align-self:flex-start;margin-top:16px;padding:11px 18px;border:1.5px solid #d8c48a;border-radius:999px}
+.linea svg{margin:26px 0 20px}
+.linea .pie{font:600 25px Ral,sans-serif;fill:#57534b}
+.linea a circle{fill:var(--crema);stroke:var(--verde);stroke-width:2.5}
+.linea a circle.boca{fill:var(--negro);stroke:var(--negro)}
+.linea a text{font:600 20px Ral,sans-serif;text-anchor:middle;fill:var(--negro)}
+.linea a circle.boca+text{fill:var(--crema);font-size:23px}
+.linea li a{grid-template-columns:34px 1fr}
+.linea li span{font-weight:600;color:var(--verde)}
+.linea li em{font-size:17px;color:#4b4740}
+.esc{margin-top:64px;padding-top:40px;border-top:1px solid #cfcabf}
+.esc .hora{font-size:17px;color:#4b4740}
+.esc .ve{border:0;padding:0;font-style:normal;color:#4b4740}
+.dice{margin:30px 0}
+.dice .q{text-align:center;font-weight:600;font-size:17px;color:var(--verde);margin-top:26px}
+.dice .t,.dice .c,.dice .b{text-align:center;max-width:22em;margin-left:auto;margin-right:auto}
+.dice .t{text-wrap:balance}
+.dice .c{font-size:17px;color:#4b4740}
+.hace,.siente{color:#4b4740}
+.hace b,.siente b{color:var(--negro)}
+details,details+details{margin-top:24px;border:0}
+summary{display:flex;align-items:center;gap:12px;list-style:none;color:var(--verde)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font:600 30px/1 Cor,serif;width:18px;text-align:center}
+details[open]>summary::before{content:"–"}
+details h4{font:600 22px/1.25 Cor,serif;margin:22px 0 8px}
+details h4:first-child{margin-top:0}
+.decia{color:#4b4740}
+
+/* La línea, en vertical: cada escena con lo que duele y lo que alivia */
+.lados{display:flex;justify-content:space-between;width:104px;margin:28px 0 6px;font-weight:600;font-size:16px;color:#4b4740}
+.lados span:last-child{color:var(--verde)}
+.linea ol{border:0;margin:0}
+.linea li a{display:grid;grid-template-columns:104px 1fr;gap:0 18px;padding:0;border:0}
+.linea li i{position:relative;display:block;min-height:150px}
+.linea li svg{position:absolute;inset:0;width:100%;height:100%;margin:0}
+.linea li path{fill:none;stroke:var(--verde);stroke-width:2.5;vector-effect:non-scaling-stroke}
+.linea li u{position:absolute;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:#8a8478}
+.linea li u.si{background:var(--verde)}
+.linea li u.boca{width:24px;height:24px;margin:-12px;background:var(--negro)}
+.linea li a>span{display:block;padding:12px 0 20px;color:var(--negro);font-weight:500}
+.linea li b{display:block;font-size:25px}
+.linea li em{grid-column:auto;display:block;margin-top:6px;line-height:1.4}
+.linea li em.si{color:var(--verde)}
+.lados{width:auto;justify-content:flex-start;gap:26px}
+.vive img{filter:none}
+.vive::after{background:linear-gradient(rgba(14,14,14,.12),rgba(14,14,14,.62) 38%,rgba(14,14,14,.9) 82%)}
